@@ -1,5 +1,12 @@
 # Změny
 
+## 0.12.2
+
+- Mapa, diagnostika a stránka ESPHome mají nahoře stejný přepínač, takže se mezi nimi dá přecházet odkudkoli.
+- Ze stránky s mapou zmizelo tlačítko Místnost je prázdná.
+- Diagnostika ukazuje správnou verzi programu.
+- Radar už nepřijme program od kohokoli v síti. Změnit ho jde jen aktualizací z GitHubu, přes USB, nebo na jeho nouzové síti. S tím zmizelo i tlačítko Safe Mode.
+
 ## 0.12.1
 
 První veřejná verze programu.
