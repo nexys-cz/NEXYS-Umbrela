@@ -1,5 +1,12 @@
 # Změny
 
+## 0.14.0
+
+- Místnost má prostě šířku a délku, stejně s radarem i bez něj. Klepnutím na číslo u stěny ho přepíšeš přímo v mapě.
+- Stěny jsou při úpravách zamčené, aby se nepohnuly omylem. Odemkne je tlačítko Změnit rozměry.
+- Nábytek, dveře a okna u stěny se posunou s ní. Co se nevejde, mapa označí a zeptá se. K původním rozměrům se dá vrátit.
+- Nové tlačítko Posunout radar: při tažení ukazuje vzdálenosti ke všem stěnám a jdou i napsat. Velikost místnosti, nábytek ani zóny se tím nepohnou.
+
 ## 0.13.3
 
 - Oprava: přehled ESPHome otevřený přepínačem stránek neukazoval žádné hodnoty.
