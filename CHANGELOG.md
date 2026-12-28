@@ -1,5 +1,11 @@
 # Změny
 
+## 0.13.2
+
+- Nový jednotný vzhled všech stránek, na mobilu i na počítači.
+- Přehled ESPHome má přepínač stránek i na síti radaru.
+- Oprava: na velkém monitoru byl pod mapou světlejší pruh.
+
 ## 0.13.1
 
 - Oprava: po zapomenutí Wi-Fi a v novém zařízení hlásila stránka na síti radaru „Radar neodpovídá“ a místo mapy se otevírala jednoduchá stránka ESPHome.
