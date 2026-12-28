@@ -1,5 +1,11 @@
 # Změny
 
+## 0.16.0
+
+- Vlastnosti nábytku i místnosti jsou v přehledných oddílech: Co to je, Vzhled, Velikost a umístění, Světlo a Home Assistant. Oddíly jdou sbalit.
+- Uložit, Zrušit změny a Zpět jsou i nahoře a zůstávají vidět při posouvání stránky.
+- 40 barev místo 12. Z toho 14 dřev s kresbou let, pro nábytek, dveře, podlahu i stěny, shora i ve 3D.
+
 ## 0.15.1
 
 - Nábytek jde otočit dokola. Židle, křeslo, taburet i ostatní kusy si pamatují, kam jsou natočené, i po uložení. Tlačítko Natočit samo je zase srovná podle zdi a stolu.
