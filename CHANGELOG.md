@@ -1,5 +1,11 @@
 # Změny
 
+## 0.18.1
+
+- Oprava počítání osob: když někdo projde těsně kolem sedícího a radar jim prohodí čísla, sedící už nezmizí. Odečte se ten, kdo odešel.
+- Kdo se vrátí dveřmi a radar mu nechá staré číslo, počítá se hned jako příchod.
+- Sedící, kterému radar jen změnil číslo, se započítá po pár vteřinách místo minut.
+
 ## 0.18.0
 
 - Okna mají volbu šířky rámu (tenký, běžný, široký) a vnitřní parapet, úzký nebo široký. Je vidět shora i ve 3D.
