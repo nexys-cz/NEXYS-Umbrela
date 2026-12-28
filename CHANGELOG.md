@@ -1,5 +1,11 @@
 # Změny
 
+## 0.18.0
+
+- Okna mají volbu šířky rámu (tenký, běžný, široký) a vnitřní parapet, úzký nebo široký. Je vidět shora i ve 3D.
+- 3D pohled má lupu s posuvníkem a procenty, je tak po ruce i při ukládání výchozího pohledu.
+- U tlačítka kalibrace je vidět stav: zkalibrováno, po kalibraci ručně změněno, nebo nejspíš nesedí.
+
 ## 0.17.0
 
 - Dveře i okna mají vlastní název. Typ dveří, směr otevírání a panty se volí zvlášť, přibyly posuvné dveře do pouzdra.
