@@ -2,7 +2,7 @@
 
 Program pro stropní radar NEXYS Umbrela (Seeed XIAO ESP32-S3 a HLK-LD6001A). Počítá osoby v místnosti a ukazuje je na mapě.
 
-Doplněk pro Home Assistant s kartou mapy je v projektu [HA-NEXYS-Umbrela](https://github.com/nexys-cz/HA-NEXYS-Umbrela).
+Doplněk pro Home Assistant s kartou mapy je v projektu [NEXYS-Umbrela-HA](https://github.com/nexys-cz/NEXYS-Umbrela-HA).
 
 ## První nahrání do prázdného ESP32
 
