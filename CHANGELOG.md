@@ -1,5 +1,11 @@
 # Změny
 
+## 0.15.1
+
+- Nábytek jde otočit dokola. Židle, křeslo, taburet i ostatní kusy si pamatují, kam jsou natočené, i po uložení. Tlačítko Natočit samo je zase srovná podle zdi a stolu.
+- Nová volba Co s ním člověk dělá: sedí, leží, sedí a pak leží, obchází ho, nebo nic. Je i v místnostech bez radaru.
+- Dlouhá příčka natočená u stěny jde uložit.
+
 ## 0.15.0
 
 - Místnost nemusí být obdélník. Tlačítko Tvar stěn přidá tvar L, komín nebo stupačky, šikmou stěnu, zaoblený roh, oblý výstupek, výklenek, arkýř, sloup i příčku.
