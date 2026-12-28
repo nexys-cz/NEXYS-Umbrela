@@ -1,5 +1,9 @@
 # Změny
 
+## 0.13.3
+
+- Oprava: přehled ESPHome otevřený přepínačem stránek neukazoval žádné hodnoty.
+
 ## 0.13.2
 
 - Nový jednotný vzhled všech stránek, na mobilu i na počítači.
