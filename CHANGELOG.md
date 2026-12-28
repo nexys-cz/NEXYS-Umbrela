@@ -1,5 +1,11 @@
 # Změny
 
+## 0.12.3
+
+- Oprava: instalace nové verze z Home Assistantu na radaru připojeném přes Wi-Fi hned skončila a nic se nestalo.
+
+Když instalace z verze 0.12.1 nebo 0.12.2 neproběhne, restartuj radar, počkej minutu a zkus ji znovu.
+
 ## 0.12.2
 
 - Mapa, diagnostika a stránka ESPHome mají nahoře stejný přepínač, takže se mezi nimi dá přecházet odkudkoli.
