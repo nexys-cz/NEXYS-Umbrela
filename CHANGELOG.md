@@ -1,5 +1,9 @@
 # Změny
 
+## 0.13.1
+
+- Oprava: po zapomenutí Wi-Fi a v novém zařízení hlásila stránka na síti radaru „Radar neodpovídá“ a místo mapy se otevírala jednoduchá stránka ESPHome.
+
 ## 0.13.0
 
 - Nová stránka Síť v horním přepínači ukazuje, k čemu je radar připojený, sílu signálu a IP adresu.
