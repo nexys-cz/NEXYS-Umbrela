@@ -1,5 +1,9 @@
 # Změny
 
+## 0.18.2
+
+- Oprava počítání osob: staré číslo, které radar nechal stát kousek od dveří, se už nezapočítá jako nový příchod, když se vedle něj někdo pohne.
+
 ## 0.18.1
 
 - Oprava počítání osob: když někdo projde těsně kolem sedícího a radar jim prohodí čísla, sedící už nezmizí. Odečte se ten, kdo odešel.
