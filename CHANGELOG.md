@@ -1,5 +1,16 @@
 # Změny
 
+## 0.17.0
+
+- Dveře i okna mají vlastní název. Typ dveří, směr otevírání a panty se volí zvlášť, přibyly posuvné dveře do pouzdra.
+- Horní hrana dveří, otvoru i okna může být rovná, se zaoblenými rohy, nebo do oblouku.
+- Okna mají barvu rámu a dělení na pole vedle sebe i nad sebou.
+- Vybraný kus jde posouvat šipkami po 1 cm, se Shiftem po 10 cm, a jde zkopírovat se vším nastavením.
+- Vzor podlahy jde otočit o 90°.
+- Výchozí 3D pohled se ukládá přímo při prohlížení místnosti, ne v úpravách. Platí i pro Home Assistant.
+- Nová kresba květin, keře a stromu. Kulatá židle má nohy pod sedákem a oblé opěradlo.
+- Oprava: váza, truhlík, monitor a další malé věci nebyly v pohledu shora vidět.
+
 ## 0.16.0
 
 - Vlastnosti nábytku i místnosti jsou v přehledných oddílech: Co to je, Vzhled, Velikost a umístění, Světlo a Home Assistant. Oddíly jdou sbalit.
