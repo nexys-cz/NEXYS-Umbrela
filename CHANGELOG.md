@@ -1,5 +1,12 @@
 # Změny
 
+## 0.13.0
+
+- Nová stránka Síť v horním přepínači ukazuje, k čemu je radar připojený, sílu signálu a IP adresu.
+- Radar jde přepojit k jiné Wi-Fi. Když se k ní nepřipojí, vrátí se sám k té předchozí.
+- IP adresa může být z DHCP nebo ruční, zvlášť pro Wi-Fi a zvlášť pro kabel. Když na ruční adrese neodpovídá router, radar se vrátí k předchozímu nastavení.
+- Tlačítko Zapomenout Wi-Fi smaže uloženou síť a zapne vlastní síť radaru.
+
 ## 0.12.3
 
 - Oprava: instalace nové verze z Home Assistantu na radaru připojeném přes Wi-Fi hned skončila a nic se nestalo.

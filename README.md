@@ -20,6 +20,14 @@ Radar si síť pamatuje i po aktualizaci. S kabelem (W5500) se Wi-Fi nastavovat 
 
 Když se radar ke své Wi-Fi nemůže připojit, asi po minutě vlastní síť spustí znovu.
 
+## Změna sítě
+
+Otevři `http://adresa-radaru/sit`, nebo nahoře na mapě klepni na **Síť**.
+
+- **Přepojit k jiné Wi-Fi:** vyber síť a zadej heslo. Když se k ní radar nepřipojí, vrátí se sám k té předchozí.
+- **IP adresa:** automaticky z DHCP, nebo ručně. Wi-Fi a kabel mají každý své nastavení. Když na ruční adrese neodpovídá router, radar se vrátí k předchozímu nastavení.
+- **Zapomenout Wi-Fi:** radar uloženou síť smaže a zapne svou vlastní, jako při prvním připojení. Se zapojeným kabelem ji zapne až po jeho odpojení.
+
 ## Mapa
 
 Otevři `http://adresa-radaru/radar`. Na `http://adresa-radaru/` je přehled všech hodnot.
