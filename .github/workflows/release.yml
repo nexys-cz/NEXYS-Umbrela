@@ -1,0 +1,26 @@
+name: Vydání
+
+# Značka v0.12.1 vytvoří vydání s oběma BINy, radary si ho pak najdou přes firmware/manifest.json
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Značka a otisk musí sedět s manifestem
+        run: |
+          test "$GITHUB_REF_NAME" = "v$(jq -r .version firmware/manifest.json)"
+          echo "$(jq -r '.builds[0].ota.md5' firmware/manifest.json)  firmware/nexys-umbrela.bin" | md5sum -c
+      - name: Popis vydání je oddíl v CHANGELOG.md
+        run: |
+          awk -v v="## ${GITHUB_REF_NAME#v}" '$0==v{on=1;next} /^## /{on=0} on' CHANGELOG.md > popis.md
+          test -s popis.md
+      - run: gh release create "$GITHUB_REF_NAME" --verify-tag --title "$GITHUB_REF_NAME" --notes-file popis.md firmware/nexys-umbrela.bin firmware/nexys-umbrela.factory.bin
+        env:
+          GH_TOKEN: ${{ github.token }}
