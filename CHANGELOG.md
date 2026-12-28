@@ -1,5 +1,12 @@
 # Změny
 
+## 0.15.0
+
+- Místnost nemusí být obdélník. Tlačítko Tvar stěn přidá tvar L, komín nebo stupačky, šikmou stěnu, zaoblený roh, oblý výstupek, výklenek, arkýř, sloup i příčku.
+- Každý kus se dá přetáhnout, změnit tažením i napsat v metrech. Mapa ho ukazuje shora i ve 3D, také v Home Assistantu.
+- Dveře, okna a nábytek drží i u nových stěn. Osoby se nekreslí do zdi a sloupy i příčky obcházejí.
+- Záloha je bokem vpravo nahoře a obsahuje i pevné IP adresy. Při obnově se jejich nastavení zapíná zvlášť, samo se nezmění.
+
 ## 0.14.0
 
 - Místnost má prostě šířku a délku, stejně s radarem i bez něj. Klepnutím na číslo u stěny ho přepíšeš přímo v mapě.
