@@ -1,5 +1,14 @@
 # Změny
 
+## 0.22.0
+
+- **Podlaha a stěny zvlášť:** každá má v úpravě místnosti svou část.
+- **Velikost dlažby:** šířka a délka dlaždice od 10 do 200 cm.
+- **Kachličky na stěnách:** celá stěna, nebo od podlahy do zvolené výšky, s vlastní barvou a velikostí. Pro všechny stěny i pro každou zvlášť, ve 2D i 3D.
+- **Historie příchodů a odchodů** ukazuje jméno dveří, kterými osoba prošla.
+- Při otočení nebo zrcadlení místnosti se barvy stěn otáčejí s ní.
+- „Kde visí radar“ se jmenuje „Umístění radaru“.
+
 ## 0.21.2
 
 - **Srozumitelnější stav:** zelená tečka znamená živá data z ESP32, červená, že se stránka teprve připojuje.
