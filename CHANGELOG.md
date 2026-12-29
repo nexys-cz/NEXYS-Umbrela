@@ -1,5 +1,14 @@
 # Změny
 
+## 0.21.0
+
+- **Virtuální laserový kříž** (Upravit místnost, Nastavení radaru): od osoby vede čára ke každé stěně i se vzdáleností, menší kříž X a Y ukazuje, kam míří osy radaru. Ve 2D i 3D, při kalibraci se ukáže sám.
+- **Přesnější kalibrace:** od pěti bodů srovná i radar, který visí trochu našikmo nebo měří kratší či delší vzdálenosti. Použije to, jen když pak body opravdu sedí líp.
+- U každého bodu kalibrace je vidět, o kolik nesedí, a jde ho změřit znovu.
+- Naměřené hodnoty se ukládají s kalibrací. Dosavadní kalibrace platí dál beze změny.
+- **Rohy místnosti:** dosah radaru má u nejvzdálenějšího rohu rezervu.
+- Natočení radaru je nově v části Nastavení radaru.
+
 ## 0.20.1
 
 - **Kolik lidí se vejde:** u každého kusu, na kterém se sedí nebo leží, jde v úpravě místnosti zadat počet lidí. Prázdné pole ho určí samo podle druhu a rozměru.
