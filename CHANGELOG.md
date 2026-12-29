@@ -1,5 +1,11 @@
 # Změny
 
+## 0.19.0
+
+- Radar jde přepnout do jiné místnosti: otevři ji a dej „Přepnout radar sem“. Dosavadní místnost zůstane uložená celá i s polohou a natočením radaru, kalibrací, zónami, citlivostí a ostatním nastavením. Po přepnutí zpátky se všechno vrátí.
+- V místnosti, kde radar zrovna není, mapa ukazuje jeho místo jako „neaktivní radar“.
+- Přepnutí přerušené výpadkem proudu se po startu samo dokončí.
+
 ## 0.18.2
 
 - Oprava počítání osob: staré číslo, které radar nechal stát kousek od dveří, se už nezapočítá jako nový příchod, když se vedle něj někdo pohne.

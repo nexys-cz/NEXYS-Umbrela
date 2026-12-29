@@ -1,14 +1,14 @@
 {
   "name": "NEXYS Umbrela",
-  "version": "0.18.2",
+  "version": "0.19.0",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "https://raw.githubusercontent.com/nexys-cz/NEXYS-Umbrela/v0.18.2/firmware/nexys-umbrela.bin",
-        "md5": "3cb0911716b4009eb691504985a19d3e",
-        "release_url": "https://github.com/nexys-cz/NEXYS-Umbrela/releases/tag/v0.18.2",
-        "summary": "NEXYS Umbrela 0.18.2"
+        "path": "https://raw.githubusercontent.com/nexys-cz/NEXYS-Umbrela/v0.19.0/firmware/nexys-umbrela.bin",
+        "md5": "b2ccd98e2768f791d7342aa42348fe7a",
+        "release_url": "https://github.com/nexys-cz/NEXYS-Umbrela/releases/tag/v0.19.0",
+        "summary": "NEXYS Umbrela 0.19.0"
       }
     }
   ]
