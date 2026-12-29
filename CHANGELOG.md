@@ -1,5 +1,10 @@
 # Změny
 
+## 0.21.2
+
+- **Srozumitelnější stav:** zelená tečka znamená živá data z ESP32, červená, že se stránka teprve připojuje.
+- Počty osob se ukážou, jen když jsou opravdu známé. Při načítání se skryjí, a když mlčí radar, je tam „Radar je offline“.
+
 ## 0.21.1
 
 - **Jednodušší kalibrace:** vede na pět bodů, od třetího jde dokončit dřív. Místo čísel řekne jen, že je v pořádku, nebo který bod změřit znovu, a když to nejde líp, nechá uložit. Už neradí kontrolovat místo dveří ve výkresu.
