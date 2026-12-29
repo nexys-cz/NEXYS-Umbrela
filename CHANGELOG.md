@@ -1,5 +1,10 @@
 # Změny
 
+## 0.19.3
+
+- **Spolehlivější odchod dveřmi ve všech místnostech:** kdo odešel a radar po něm nechal stát bod u dveří, odečte se nejpozději za půl minuty. Dřív mohl zůstat započítaný, hlavně tam, kde je víc dveří blízko sebe.
+- Platí to i pro toho, kdo zmizí za otevřenými dveřmi. Kdo stojí u dveří úplně bez hnutí, může se také odečíst a s prvním pohybem se vrátí.
+
 ## 0.19.2
 
 - Místnosti drží svoje pořadí i po přepnutí radaru, mění se jen značka ◉ u té, kde radar visí.
