@@ -1,5 +1,9 @@
 # Změny
 
+## 0.21.1
+
+- **Jednodušší kalibrace:** vede na pět bodů, od třetího jde dokončit dřív. Místo čísel řekne jen, že je v pořádku, nebo který bod změřit znovu, a když to nejde líp, nechá uložit. Už neradí kontrolovat místo dveří ve výkresu.
+
 ## 0.21.0
 
 - **Virtuální laserový kříž** (Upravit místnost, Nastavení radaru): od osoby vede čára ke každé stěně i se vzdáleností, menší kříž X a Y ukazuje, kam míří osy radaru. Ve 2D i 3D, při kalibraci se ukáže sám.
