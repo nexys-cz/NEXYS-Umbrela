@@ -1,5 +1,13 @@
 # Změny
 
+## 0.20.1
+
+- **Kolik lidí se vejde:** u každého kusu, na kterém se sedí nebo leží, jde v úpravě místnosti zadat počet lidí. Prázdné pole ho určí samo podle druhu a rozměru.
+- **Dva na jedné židli:** když na sezení vyjde víc lidí, než se tam vejde, ten nejvzdálenější se na mapě posadí na volné místo hned vedle svého bodu. Počet osob to nemění.
+- **Vedle sebe, ne na sobě:** lidé na jednom gauči, lavici nebo posteli se kreslí vedle sebe.
+- Kdo vstane od stolu, přejde k nejbližšímu okraji, ne zpátky k původní židli.
+- Rozměr místnosti se ve 3D nekryje s dveřmi otevřenými ven.
+
 ## 0.20.0
 
 - **Průchody nejsou prázdné:** za otevřenými dveřmi a průchody podlaha ve 3D plynule pokračuje a ztrácí se v mlze. Barva vychází ze zdí místnosti a při šeru ztmavne spolu s ní.
