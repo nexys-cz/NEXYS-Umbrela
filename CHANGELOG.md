@@ -1,5 +1,10 @@
 # Změny
 
+## 0.19.1
+
+- Místo radaru na mapě, které nastavíš rukou, už kalibrace nezmění. Srovná jen tečky osob a napíše, o kolik.
+- „Posunout radar“ po kalibraci posune jen značku na mapě, kalibrace dál platí a není nutné ji opakovat.
+
 ## 0.19.0
 
 - Radar jde přepnout do jiné místnosti: otevři ji a dej „Přepnout radar sem“. Dosavadní místnost zůstane uložená celá i s polohou a natočením radaru, kalibrací, zónami, citlivostí a ostatním nastavením. Po přepnutí zpátky se všechno vrátí.
