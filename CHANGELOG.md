@@ -1,5 +1,10 @@
 # Změny
 
+## 0.19.2
+
+- Místnosti drží svoje pořadí i po přepnutí radaru, mění se jen značka ◉ u té, kde radar visí.
+- Pořadí si změníš v „Upravit místnost“ tlačítkem „Posunout v seznamu dopředu“.
+
 ## 0.19.1
 
 - Místo radaru na mapě, které nastavíš rukou, už kalibrace nezmění. Srovná jen tečky osob a napíše, o kolik.
