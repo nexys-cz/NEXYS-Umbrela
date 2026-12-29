@@ -1,5 +1,12 @@
 # Změny
 
+## 0.20.0
+
+- **Průchody nejsou prázdné:** za otevřenými dveřmi a průchody podlaha ve 3D plynule pokračuje a ztrácí se v mlze. Barva vychází ze zdí místnosti a při šeru ztmavne spolu s ní.
+- **Názvy sousedních místností:** název dveří (Upravit místnost, dveře, Název) se ukáže za prahem, ve 2D i 3D.
+- Obojí jde vypnout přepínačem **Sousední místnosti** pod mapou.
+- **Přístup k sezení a rozměry místnosti** jsou vidět i ve 3D, dosud jen v pohledu shora.
+
 ## 0.19.3
 
 - **Spolehlivější odchod dveřmi ve všech místnostech:** kdo odešel a radar po něm nechal stát bod u dveří, odečte se nejpozději za půl minuty. Dřív mohl zůstat započítaný, hlavně tam, kde je víc dveří blízko sebe.
